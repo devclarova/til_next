@@ -17,7 +17,7 @@ li {
 
 html {
   font-size: 16px;
-  overflow: hidden;
+  overflow-x: hidden;
 }
 
 body {
